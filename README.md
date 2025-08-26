@@ -189,8 +189,6 @@ Then verify the installation by running `goose -version`
 
 ### Deploying the Service
 
-When you are deploying the fm-fd-service with Terraform, Erik covers some troubleshooting tips throughout the lesson. Here are some additional troubleshooting tips:
-
 **Clean up your local docker images and push up a fresh image to ECR**
 
 ```bash
